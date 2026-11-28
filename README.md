@@ -20,16 +20,6 @@
 - 🛢 &#160; 数据与 AI ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![LLM](https://img.shields.io/badge/-LLM-6E40C9?style=flat-square)
 - 🔧 &#160; 工具 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
-### 📦 代表作
-
-| 项目 | 是什么 | 技术 |
-| --- | --- | --- |
-| [dsh-approval-reminder](https://github.com/In-clude/dsh-approval-reminder) | DSH 审批/完成提醒插件，接入 Edge 与 Windows 通知 | JavaScript |
-| [dsh-updater](https://github.com/In-clude/dsh-updater) | 一条命令更新 DSH 本体与插件 | PowerShell |
-| [deepseek-api-usage-stats](https://github.com/In-clude/deepseek-api-usage-stats) | 按 API Key 汇总 DeepSeek 消费的油猴脚本 | JavaScript |
-| [In-clude-Text-comparison-tool](https://github.com/In-clude/In-clude-Text-comparison-tool) | 文本比对小工具 | Python |
-| [Character-encoding](https://github.com/In-clude/Character-encoding) | 修复 MMD 模型 ReadMe 文档字符乱码 | C# |
-
 ### 🎬 也在 B 站做 MMD
 
 [**includeミク**](https://space.bilibili.com/12045458) ｜ MMD / C4D / 初音ミク ｜ 41 个投稿
