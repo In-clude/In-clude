@@ -24,13 +24,4 @@
 
 [**includeミク**](https://space.bilibili.com/12045458) ｜ MMD / C4D / 初音ミク ｜ 41 个投稿
 
-从 TDA 式初音的三维动画，到动画片段的 4K 超分。上面那个 [Character-encoding](https://github.com/In-clude/Character-encoding)，就是做这些的时候被模型包里的乱码 ReadMe 逼出来的。
-
-### 📫 找到我
-
-- B 站：[![Bilibili](https://img.shields.io/badge/-Bilibili-FB7299?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/12045458)
-- 插件精选：[awesome-dsh-plugin](https://github.com/In-clude/awesome-dsh-plugin)
-
----
-
-⭐️ From [In-clude](https://github.com/In-clude)
+从 TDA 式初音的三维动画，到动画片段的 4K 超分。
