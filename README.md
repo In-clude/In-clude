@@ -11,7 +11,6 @@
 - **[Lyrics](https://github.com/In-clude/dsh-lyrics-pa)** — 像和人聊天一样自然的语音伙伴
 - **[dsh-updater](https://github.com/In-clude/dsh-updater)** — 一键更新 DSH 本体与全部插件，不用再手动翻目录
 - **[dsh-approval-reminder](https://github.com/In-clude/dsh-approval-reminder)** — 任务等你审批、或者跑完了，用 Windows / Edge 桌面通知喊你
-- **[deepseek-api-usage-stats](https://github.com/In-clude/deepseek-api-usage-stats)** — 油猴脚本，在 DeepSeek 开放平台按 API Key 汇总消费金额
 
 ### 🛠 技术栈
 
