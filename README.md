@@ -8,6 +8,7 @@
 
 ### 🔭 现在在做
 
+- **[JianPi](https://github.com/In-clude/jian-pi)** — 基于 Tauri 和 gaiacpp 的轻量化个人电脑助手
 - **[Lyrics](https://github.com/In-clude/dsh-lyrics-pa)** — 像和人聊天一样自然的语音伙伴
 - **[dsh-updater](https://github.com/In-clude/dsh-updater)** — 一键更新 DSH 本体与全部插件，不用再手动翻目录
 - **[dsh-approval-reminder](https://github.com/In-clude/dsh-approval-reminder)** — 任务等你审批、或者跑完了，用 Windows / Edge 桌面通知喊你
